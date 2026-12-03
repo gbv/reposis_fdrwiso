@@ -15,7 +15,7 @@
     </p>
     <p>
       Mit Ihren so erstellten Zugangsdaten bzw. via Shibboleth können Sie sich nun jederzeit bei Emporion
-      <a href="../servlets/MCRLoginServlet?url=../content/index.xml">anmelden</a>.
+      <a href="../servlets/MCRLoginServlet?url=%2Fcontent%2Findex.xml">anmelden</a>.
     </p>
   </section>
 
@@ -31,7 +31,7 @@
     </p>
     <p>
       With your access data, you can now
-      <a href="../servlets/MCRLoginServlet?url=../content/index.xml">log in</a>
+      <a href="../servlets/MCRLoginServlet?url=%2Fcontent%2Findex.xml">log in</a>
       to the Emperion server at any time to publish as many contributions as you wish in Open Access.
     </p>
   </section>
